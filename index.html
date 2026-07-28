@@ -56,10 +56,25 @@
           <h2 id="games-title">작은 전략과<br>꾸준한 성장.</h2>
           <p class="section-copy">삼국지6의 상태·세력·장수 시스템에서 영감을 받은 지렁이 게임 준비 영역입니다.</p>
         </div>
-        <div class="game-placeholder" aria-label="게임 준비 영역">
-          <span class="game-badge">COMING SOON</span>
-          <strong>Worm Campaign</strong>
-          <p>키보드·터치 조작 게임이 다음 루프에서 추가됩니다.</p>
+        <div class="game-panel" aria-label="지렁이 게임">
+          <div class="game-stats" aria-live="polite">
+            <span>Score <strong id="score">0</strong></span>
+            <span>Best <strong id="high-score">0</strong></span>
+            <span id="game-status">Ready</span>
+          </div>
+          <canvas id="game-canvas" width="480" height="320" aria-label="지렁이 게임 보드"></canvas>
+          <div class="game-actions">
+            <button class="game-button game-primary" id="start-game" type="button">Start game</button>
+            <button class="game-button" id="pause-game" type="button" disabled>Pause</button>
+            <button class="game-button" id="restart-game" type="button">Restart</button>
+          </div>
+          <div class="direction-pad" aria-label="모바일 방향 조작">
+            <button type="button" data-direction="up" aria-label="위로 이동">↑</button>
+            <button type="button" data-direction="left" aria-label="왼쪽으로 이동">←</button>
+            <button type="button" data-direction="down" aria-label="아래로 이동">↓</button>
+            <button type="button" data-direction="right" aria-label="오른쪽으로 이동">→</button>
+          </div>
+          <p class="game-help">WASD 또는 방향키 · 모바일 버튼 · Space 일시정지</p>
         </div>
       </section>
 
