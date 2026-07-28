@@ -1,90 +1,17 @@
 <!doctype html>
 <html lang="ko">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Pocabi professional portfolio demo">
-    <title>Pocabi — Professional Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Pocabi professional portfolio demo"><title>Pocabi — Professional Portfolio</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="Pocabi home">Pocabi<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="주요 메뉴">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-game" href="#games">Games</a>
-      </nav>
-    </header>
-
+    <header class="site-header"><a class="brand" href="#home" aria-label="Pocabi home">Pocabi<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="site-nav" aria-label="주요 메뉴"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="nav-game" href="#games">Games</a></nav></header>
     <main>
-      <section id="home" class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Professional portfolio · Demo</p>
-        <h1 id="hero-title">명확한 정보와<br><em>작은 실험</em>을 설계합니다.</h1>
-        <p class="hero-copy">프로필 자료 확인 전 단계의 가상 소개 영역입니다. 실제 정보는 사람 확인 후 반영합니다.</p>
-        <a class="primary-button" href="#projects">작업 살펴보기 <span aria-hidden="true">↗</span></a>
-      </section>
-
-      <section id="about" class="content-section" aria-labelledby="about-title">
-        <p class="eyebrow">01 · About</p>
-        <h2 id="about-title">사용자에게 필요한 정보를<br>가볍고 빠르게 전달합니다.</h2>
-        <p class="section-copy">이 영역은 접근 유저에 맞춘 일반화된 소개와 검증된 프로필 콘텐츠를 담습니다. 현재 내용은 Demo/가상 정보입니다.</p>
-      </section>
-
-      <section id="projects" class="content-section" aria-labelledby="projects-title">
-        <p class="eyebrow">02 · Selected work</p>
-        <h2 id="projects-title">Projects</h2>
-        <div class="card-grid">
-          <article class="info-card"><span class="card-index">01</span><h3>Project Demo</h3><p>확인 후 업데이트할 프로젝트 요약입니다.</p></article>
-          <article class="info-card"><span class="card-index">02</span><h3>Research Demo</h3><p>확인 후 업데이트할 연구 요약입니다.</p></article>
-        </div>
-      </section>
-
-      <section id="experience" class="content-section" aria-labelledby="experience-title">
-        <p class="eyebrow">03 · Experience</p>
-        <h2 id="experience-title">Experience &amp; Research</h2>
-        <p class="section-copy">경력·학력·연구 내용은 확인되지 않은 가상값으로 표시하지 않고, 사람 확인 후 업데이트합니다.</p>
-      </section>
-
-      <section id="games" class="games-section" aria-labelledby="games-title">
-        <div>
-          <p class="eyebrow">04 · Games</p>
-          <h2 id="games-title">작은 전략과<br>꾸준한 성장.</h2>
-          <p class="section-copy">삼국지6의 상태·세력·장수 시스템에서 영감을 받은 지렁이 게임 준비 영역입니다.</p>
-        </div>
-        <div class="game-panel" aria-label="지렁이 게임">
-          <div class="game-stats" aria-live="polite">
-            <span>Score <strong id="score">0</strong></span>
-            <span>Best <strong id="high-score">0</strong></span>
-            <span id="game-status">Ready</span>
-          </div>
-          <canvas id="game-canvas" width="480" height="320" aria-label="지렁이 게임 보드"></canvas>
-          <div class="game-actions">
-            <button class="game-button game-primary" id="start-game" type="button">Start game</button>
-            <button class="game-button" id="pause-game" type="button" disabled>Pause</button>
-            <button class="game-button" id="restart-game" type="button">Restart</button>
-          </div>
-          <div class="direction-pad" aria-label="모바일 방향 조작">
-            <button type="button" data-direction="up" aria-label="위로 이동">↑</button>
-            <button type="button" data-direction="left" aria-label="왼쪽으로 이동">←</button>
-            <button type="button" data-direction="down" aria-label="아래로 이동">↓</button>
-            <button type="button" data-direction="right" aria-label="오른쪽으로 이동">→</button>
-          </div>
-          <p class="game-help">WASD 또는 방향키 · 모바일 버튼 · Space 일시정지</p>
-        </div>
-      </section>
-
-      <section id="contact" class="content-section contact-section" aria-labelledby="contact-title">
-        <p class="eyebrow">05 · Contact</p>
-        <h2 id="contact-title">Let's connect.</h2>
-        <p class="section-copy">이메일·SNS·연락처는 가상 Demo 값으로 생성하지 않으며, 확인 후 추가합니다.</p>
-      </section>
-    </main>
-
-    <footer class="site-footer"><span>Pocabi Portfolio · Demo</span><a href="#home">Back to top ↑</a></footer>
+      <section id="home" class="hero" aria-labelledby="hero-title"><p class="eyebrow">Professional portfolio · Demo</p><h1 id="hero-title">명확한 정보와<br><em>작은 실험</em>을 설계합니다.</h1><p class="hero-copy">프로필 자료 확인 전 단계의 가상 소개 영역입니다. 실제 정보는 사람 확인 후 반영합니다.</p><a class="primary-button" href="#projects">작업 살펴보기 <span aria-hidden="true">↗</span></a></section>
+      <section id="about" class="content-section" aria-labelledby="about-title"><p class="eyebrow">01 · About</p><h2 id="about-title">사용자에게 필요한 정보를<br>가볍고 빠르게 전달합니다.</h2><p class="section-copy">검증된 프로필 자료를 바탕으로 문제를 구조화하고 작은 실험으로 확인하는 과정을 소개하는 Demo/가상 영역입니다.</p></section>
+      <section id="projects" class="content-section" aria-labelledby="projects-title"><p class="eyebrow">02 · Selected work</p><h2 id="projects-title">Projects</h2><div class="card-grid"><article class="info-card"><span class="card-index">01 · Demo</span><h3>Color Chain Lab</h3><p>색상 연결 퍼즐의 규칙·입력·연쇄 피드백을 실험하는 가상 프로젝트입니다.</p></article><article class="info-card"><span class="card-index">02 · Demo</span><h3>Responsive Portfolio</h3><p>정보 우선 구조와 모바일 탐색 흐름을 검토하는 가상 웹 프로젝트입니다.</p></article><article class="info-card"><span class="card-index">03 · Demo</span><h3>Research Note</h3><p>사용자 행동과 인터랙션을 관찰하는 가상 연구 기록 영역입니다.</p></article></div></section>
+      <section id="experience" class="content-section" aria-labelledby="experience-title"><p class="eyebrow">03 · Experience</p><h2 id="experience-title">Experience &amp; Research</h2><p class="section-copy">경력·학력·연구 내용은 확인되지 않은 사실로 만들지 않고, 사람 확인 후 업데이트합니다. 현재는 Demo/가상 정보입니다.</p></section>
+      <section id="games" class="games-section" aria-labelledby="games-title"><div><p class="eyebrow">04 · Games</p><h2 id="games-title">연쇄를 만들고<br>점수를 쌓으세요.</h2><p class="section-copy">같은 색 4개를 연결해 지우고, 빈칸이 생기면 각 뿌요가 독립적으로 내려오는 색상 연결 낙하 퍼즐입니다.</p></div><div class="game-panel" aria-label="색상 연결 낙하 퍼즐"><div class="game-stats" aria-live="polite"><span>Score <strong id="score">0</strong></span><span>Best <strong id="high-score">0</strong></span><span id="chain-status">Chain 0</span><span id="game-status">Ready</span></div><div id="chain-event" class="chain-event" aria-live="polite">연쇄를 만들어보세요.</div><div class="puzzle-layout"><div class="puzzle-board-wrap"><canvas id="game-canvas" width="300" height="600" aria-label="색상 연결 퍼즐 보드"></canvas><div class="game-actions"><button class="game-button game-primary" id="start-game" type="button">Start game</button><button class="game-button" id="pause-game" type="button" disabled>Pause</button><button class="game-button" id="restart-game" type="button">Restart</button></div><div class="direction-pad" aria-label="모바일 퍼즐 조작"><button type="button" data-action="rotate" aria-label="블록 회전">↻</button><button type="button" data-action="left" aria-label="왼쪽 이동">←</button><button type="button" data-action="down" aria-label="아래 이동">↓</button><button type="button" data-action="right" aria-label="오른쪽 이동">→</button><button type="button" data-action="drop" aria-label="바로 떨어뜨리기">⇣</button></div></div><aside class="game-guide" aria-labelledby="guide-title"><span class="game-badge">BEGINNER GUIDE</span><h3 id="guide-title">색을 연결해<br>연쇄를 만드세요.</h3><ol><li>두 색상 블록을 좌우로 움직이고 회전합니다.</li><li>같은 색 4개 이상이 이어지면 사라집니다.</li><li>빈틈이 생기면 각 뿌요가 독립적으로 내려옵니다.</li><li>연속으로 지우면 Chain 단계와 점수 보너스를 얻습니다.</li></ol><p class="game-help">← → 이동 · ↑ 회전 · ↓ 빠르게 · Space 즉시 낙하</p><a class="rule-link" href="https://puyo.sega.com/tetris/mode/lesson/index.html" target="_blank" rel="noreferrer">공식 규칙 참고 ↗</a></aside></div></div></section>
+      <section id="contact" class="content-section contact-section" aria-labelledby="contact-title"><p class="eyebrow">05 · Contact</p><h2 id="contact-title">Let's connect.</h2><p class="section-copy">이메일·SNS·연락처는 가상 Demo 값으로 생성하지 않으며, 확인 후 추가합니다.</p></section>
+    </main><footer class="site-footer"><span>Pocabi Portfolio · Demo</span><a href="#home">Back to top ↑</a></footer>
   </body>
 </html>
